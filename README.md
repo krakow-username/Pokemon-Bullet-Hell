@@ -15,7 +15,7 @@ A 2D bullet hell fan game written in Java with [Processing](https://processing.o
 
 ## How it's built
 
-About 1,100 lines of Processing (Java) across 16 files, organized with object-oriented design:
+About 1,100 lines of Processing (Java) across 16 files, written by hand in the pre-generative AI era, organized with object-oriented design:
 
 - `GameObject` is the base class. `Ship` (the player), `Bullet`, `Astroid` (Minior), `Jirachi`, `Rayquaza` and `Particle` all extend it, so the main loop can update and draw every object the same way.
 - A simple state machine (`mode` with `INTRO`, `GAME`, `BOSSINTRO`, `BOSSFIGHT`, `PAUSE`, `GAMEOVER`) switches between screens.
